@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vision Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">VISION</span>
+            </div>
+            <h1>Turn Dreams Into Plans</h1>
+            <p class="subtitle">AI-powered task breakdown that transforms your ambitious goals into clear, actionable steps</p>
+        </div>
+        
+        <div class="input-card">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    class="input-field" 
+                    id="goal-input" 
+                    placeholder="Launch a mobile app in 3 months..."
+                >
+            </div>
+            <button class="btn-generate" id="generate-plan-btn">
+                <span>Generate Smart Plan</span>
+            </button>
+        </div>
+        
+        <div class="loader" id="loader">
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+        </div>
+        
+        <div class="error-message" id="error-message"></div>
+        
+        <div class="plan-section" id="plan-output"></div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
